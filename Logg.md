@@ -7,3 +7,8 @@ En hub för en ny sida som är modulerar bar för ens egna behov. Man ska kunna 
 Den ska vara anpassad till iPhone 4, iPad och för desktop.
 
 ### Skisser
+
+### 2017-04-18
+Idag:
+Problem:
+Nästa:
