@@ -1,7 +1,0 @@
-# NewT
-
-### Vad för sida?
-En hub för en ny sida som är modulerar bar för ens egna behov. Man ska kunna lägga till nya widgets så som en klocka, konverterare eller väder.
-
-### Vilka enheter
-Den ska vara anpassar
