@@ -12,3 +12,5 @@ Den ska vara anpassad till iPhone 4, iPad och för desktop.
 Idag:
 Problem:
 Nästa:
+
+Idag har jag funderat på vad jag ska göra och kommit på att jag ska göra en Hub för en ny tab som samlar saker som klocka, väder eller en konverterare. Jag har börjat måla upp hur det ska se ut på de olika enheterna men det liknar min gamla uppgift väldigt mycket så jag får ändra hur det ser ut för de olika enheterna mer.
