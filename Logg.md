@@ -1,7 +1,10 @@
 # NewT
 
+### Färgtema
+[Färgtema](https://material.io/color/#!/?view.left=0&view.right=0&primary.color=1DE9B6&secondary.color=D81B60)
+
 ### Vad för sida?
-En sida som används för att samla det bästa av dem bästa programmen för sin dator, mobil osv! Man kan välja kategori (så som android, Windows, Mac). Man skall även kunna lägga till egna program som andra kan se.
+En sida där man kan "ladda ner mera pixlar", till och med 3D pixlar! Liknande Download more ram iden. Den ska ha en lång start sida som innehåller fördelarna med mera pixlar och de olika versionerna man kan ladda ner.
 
 ### Vilka enheter?
 Den ska vara anpassad till iPhone 4, iPad och för desktop.
@@ -23,7 +26,4 @@ Att det liknar min gamla uppgift väldigt mycket men jag gillar min ide.
 ### Idag ska jag:
 Börja koda hemsidan och göra en liten mer unik ide.
 
-Jag har bestämt mig för en ny ide som jag kommer att göra som är en samling utav bra program till ens dator/telefon osv.
-
-
-
+Jag har bestämt mig för en ny ide som är en skämt sida där man kan "ladda ner mera pixlar", till och med 3D pixlar! Jag har gjort snabba skisser på de olika vyerna och har börjat med css och html filerna. Problemet under denna lektion blev att jag hade väldigt svårt att välja vilken ide jag skulle göra eftersom min första ide var för komplicerad och krävde webbserverprogrammering. Nu har jag kommit på en ide där jag kan använda de grejer jag gillade ifrån min första version men inte kräver någon webbserverprogrammering, alltså bara det visuella ifrån det jag gillade.
