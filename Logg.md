@@ -36,3 +36,8 @@ Tog rätt så lång tid att skissa och få det att ändras mellan de olika vyern
 ### Idag ska jag:
 Koda mer på hemsidan, göra en basic version utav första sidan.
 
+Idag har jag lagt till en header som innehåller en h1 titel där det står namnet på min hemsida, denna titel är genomskinlig vilket gör att den smälter bra in visuellt med bakgrundsfärgen. Jag hara även börjat göra korten som det står de olika versionerna man kan köpa, det innehåller en container div som håller en top, img och description div. Top diven har en bakgrundfärg och är för tillfället en tredjedel utav container diven och är där för att se snygg ut, diven som ska ha en bild i sig har en border-radius som gör att det blir en cirkel och har för tillfället en bakgrundsbild men ska ha mängden pixlar som man köper i sig. Sen sista diven som är för "descriptionen" har en lista, en unordered list som berättar fördelarna med den versionen man köper.
+
+Jag har även gjort en div som jag kallar för "hero" och är en div som har en bakgrundsbild och en stor rubrik där det står: "Download more" i h2 och nästa rad: "PIXELS" i h1. Detta har syftet att berätta användaren vad hemsidan handlar om!
+
+Jag försökte göra så att denna hade en parallax effekt med hjälp av internet guider men jag hade problem med det eftersom vad jag tror är att jag länkade flera jquery bibliotek, jag skall utföra ett nytt försök snart.
