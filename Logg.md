@@ -27,3 +27,12 @@ Att det liknar min gamla uppgift väldigt mycket men jag gillar min ide.
 Börja koda hemsidan och göra en liten mer unik ide.
 
 Jag har bestämt mig för en ny ide som är en skämt sida där man kan "ladda ner mera pixlar", till och med 3D pixlar! Jag har gjort snabba skisser på de olika vyerna och har börjat med css och html filerna. Problemet under denna lektion blev att jag hade väldigt svårt att välja vilken ide jag skulle göra eftersom min första ide var för komplicerad och krävde webbserverprogrammering. Nu har jag kommit på en ide där jag kan använda de grejer jag gillade ifrån min första version men inte kräver någon webbserverprogrammering, alltså bara det visuella ifrån det jag gillade.
+
+## 2017-04-27
+### Förra lektionen gjorde jag:
+Lade till en "template" med allt innehåll som man behöver för hemsidan
+### Problemet blev:
+Tog rätt så lång tid att skissa och få det att ändras mellan de olika vyerna
+### Idag ska jag:
+Koda mer på hemsidan, göra en basic version utav första sidan.
+
