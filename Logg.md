@@ -41,3 +41,13 @@ Idag har jag lagt till en header som innehåller en h1 titel där det står namn
 Jag har även gjort en div som jag kallar för "hero" och är en div som har en bakgrundsbild och en stor rubrik där det står: "Download more" i h2 och nästa rad: "PIXELS" i h1. Detta har syftet att berätta användaren vad hemsidan handlar om!
 
 Jag försökte göra så att denna hade en parallax effekt med hjälp av internet guider men jag hade problem med det eftersom vad jag tror är att jag länkade flera jquery bibliotek, jag skall utföra ett nytt försök snart.
+
+## 2017-04-29
+### Förra lektionen gjorde jag:
+En header, kort där man skall köpa produkten
+### Problemet blev:
+Att jag hade problem med att fixa en parallax effekt.
+### Idag ska jag:
+Försöka fixa parallax effekten samt en article som skall innehålla text.
+
+Jag har lyckats med en parallax effekt som är en effekt som har en bild som rör sig i annan fart än annat innehåll, den har även en div med min "hero text" som är en h3 och h1 rubrik där det står download more pixels. Jag ville att denna text skulle vara ovan parallax effekten så jag gav diven position: absolute; och top: 0; och den är nu ovanför parallax effekten, den har även en bakgrundsfärg som är genomskinlig så den ändrar bilden bakom till en blå nyans. Jag fixade parallaxen med hjälp av materializecss som är ett bibliotek som simplificerar mycket användbar kod. I min header så la jag till en meny knapp som ser ut som windows 95 start knappen, det är en bild.
