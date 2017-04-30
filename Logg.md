@@ -51,3 +51,11 @@ Att jag hade problem med att fixa en parallax effekt.
 Försöka fixa parallax effekten samt en article som skall innehålla text.
 
 Jag har lyckats med en parallax effekt som är en effekt som har en bild som rör sig i annan fart än annat innehåll, den har även en div med min "hero text" som är en h3 och h1 rubrik där det står download more pixels. Jag ville att denna text skulle vara ovan parallax effekten så jag gav diven position: absolute; och top: 0; och den är nu ovanför parallax effekten, den har även en bakgrundsfärg som är genomskinlig så den ändrar bilden bakom till en blå nyans. Jag fixade parallaxen med hjälp av materializecss som är ett bibliotek som simplificerar mycket användbar kod. I min header så la jag till en meny knapp som ser ut som windows 95 start knappen, det är en bild.
+
+## 2017-04-30
+### Förra lektionen gjorde jag:
+Parallax effekt, header
+### Problemet blev:
+Att positionera texten över effekten
+### Idag ska jag:
+Skapa flera viktiga delar till sidan som en footer, "3 bra saker med mer pixlar" och javascript för det.
