@@ -59,3 +59,5 @@ Parallax effekt, header
 Att positionera texten över effekten
 ### Idag ska jag:
 Skapa flera viktiga delar till sidan som en footer, "3 bra saker med mer pixlar" och javascript för det.
+
+Jag har gjort tre div som jag kallar för "slide" som har tre olika fördelar med mera pixlar, den diven innehåller en text del som är en div med en h1 rubrik och en paragraph som säger "Click to read more", detta är på mobil sidan så då får det inte plats med så mycket och därav för att läsa mer om en grej så ska man trycka på den och det ska öppna en sida men information om den, detta gör jag med javascript som kallas då man trycker på en slide, det skickar med dess ID som används för att visa rätt sida
