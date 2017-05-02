@@ -69,5 +69,8 @@ Tre "slides"
 Att få en bra höjd på readmore fönstret då det inte såg bra ut
 ### Idag ska jag:
 Mer detaljerad footer, fixa iconer
+### Nästa lektion ska jag:
+Mer detaljerad footer.. Read more för alla kategorier
 
-text
+Idag har jag fixat ikoner och dem gjordes från Windows 95 ikonerna, jag använde lagermaskar och valde ut tre ikoner och exporterade dem i 80*80px. Jag har även fixat mer ikoner till vilka kompatibla enheter det fungerar till, här använde jag även lagermaskar efter jag hade markerat ikonerna med Magic Wand tool.
+Jag har också tagit bort diven med namnet slide_text padding eftersom jag placerade dem istället i mitten utav skärmen så jag la till justify-content: center; så dem skulle vara i center i x led för den hade flex-direction: row.
