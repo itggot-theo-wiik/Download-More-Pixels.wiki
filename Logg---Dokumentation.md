@@ -86,3 +86,15 @@ Göra footer, read more sidorna + dess js
 Göra färdigt tabellen som innehåller de olika versionerna man kan köpa samt den man kan ändra för ens egna version
 
 Idag har jag skapat en tabell (table) som används för att visa det olika versionerna som man kan köpa/ladda ner. Detta kommer även användas för att man skall kunna göra egna versioner med egen mängd pixlar och width osv. Jag har även gjort en knapp som man kan trycka på för att köpa. Pixlar, den har en border som är en pixel tjock, svart färg och är prickig för att likna Windows 95 knapparna. Jag tog även bort en parallax effekt eftersom den skapade frame drops. Så vad jag gjorde var att jag gjorde den enbart till en vanlig bild och tog bort den klass som gjorde att den fick parallax effekten.
+
+## 2017-05-16
+### Förra lektionen gjorde jag:
+En tabell, knapp
+### Problemet blev:
+Tabellen blev ful
+### Idag ska jag:
+Göra tabellen snygg.
+### Nästa lektion ska jag:
+text
+
+text
