@@ -109,4 +109,4 @@ Fortsätta med navigationen
 ### Nästa lektion ska jag:
 blank
 
-text
+Jag har lagt till en div som innehåller headern och start menyn och denna används för att göra så att startmenyn alltid är rätt placerad, den har ingen specifik höjd eller bredd utan är bara viktig för att på platta och desktop vy ska vara placerad på botten utav sidan. Jag har även gjort en shutdown skärm som är 100vw bred och 100vh hög, den innehåller en bild som är apple logot och en animerad laddnings ikon, dem är placerade i mitten utav shutdown skärmen med justify-content och align-items center. Jag har även lagt till en @media då skärmen är större en 1000px. Vid detta läge så blir h1 titlarna inom artiklar större, artiklarnas bredd ändras till 75%, och får en margin på vänster på 200px.
