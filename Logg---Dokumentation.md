@@ -99,7 +99,7 @@ Fortsätta med navigationen
 
 Idag har jag skapat en div som heter start_menu, den har den klassiska bordern som de andra enheterna har. Diven har en bredd på 159 pixlar. Denna innehåller två olika divs, en som är den verticala diven som innehåller en text som är roterad för att symbolisera windows 95 stilen, jag har roterat texten med rotate. I start_menu finns det även en div som är lista utav de olika kategorierna, dem är 32px höga och har två div innuti sig, den första som innehåller en bild samt har en margin på 10px åt höger och vänster. Sedan en förklarande text bredvid åt höger. Håller man över en kategori ska den öppna flera sub-kategorier som visas.
 
-## 2017-05-16
+## 2017-05-21
 ### Förra lektionen gjorde jag:
 Början på navigering
 ### Problemet blev:
