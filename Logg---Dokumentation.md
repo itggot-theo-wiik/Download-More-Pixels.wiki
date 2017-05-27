@@ -111,7 +111,7 @@ Fortsätta med navigationen
 
 Jag har lagt till en div som innehåller headern och start menyn och denna används för att göra så att startmenyn alltid är rätt placerad, den har ingen specifik höjd eller bredd utan är bara viktig för att på platta och desktop vy ska vara placerad på botten utav sidan. Jag har även gjort en shutdown skärm som är 100vw bred och 100vh hög, den innehåller en bild som är apple logot och en animerad laddnings ikon, dem är placerade i mitten utav shutdown skärmen med justify-content och align-items center. Jag har även lagt till en @media då skärmen är större en 1000px. Vid detta läge så blir h1 titlarna inom artiklar större, artiklarnas bredd ändras till 75%, och får en margin på vänster på 200px.
 
-## 2017-05-24
+## 2017-05-24 - 2017-05-28
 ### Förra lektionen gjorde jag:
 Började med desktop och platta vy. Navigations baren
 ### Problemet blev:
@@ -121,4 +121,13 @@ Göra tabellen, ipad och desktop vy
 ### Nästa lektion ska jag:
 text
 
+**De tre fördelarna med flera pixlar för ipad och desktop**
+***
+Då skärmen blir anpassad för plattor så göms de gamla divsen vid namn "slide" och då visas...
+Då gömmer den den bit där texten stog och visar sedan istället en ny div inuti denna samma div som har all text i sig istället för att man skall trycka på dem eftersom det är en större skärm och det får plats allt
+Den innehåller en rubrik och en paragraph, och den diven som håller bilden och denna text ändrar det hållet den är positionerad med flexbox. Så den blir positionerad som en row
+
+
+**Start skärmen**
+***
 text
