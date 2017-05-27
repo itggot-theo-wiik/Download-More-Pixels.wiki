@@ -132,6 +132,7 @@ text
 ***
 * För desktop så göms parallax effekten och istället ändras text behållar (behållaren...) till höjden 100vh samt att den får en rosa bakgrund.
 * Text be behållaren får en bild bakgrund som jag planerar på att slumpa då man startar sidan.
+* Med javascript så har jag gjort så att om man skrollar ner (över 2 pixlar) så kommer text behållar behållaren få en höjd på 40vh istället så det skapar en cool effekt, denna blir vanlig storlek då man skrollar högst upp. Problemet med detta som jag inte har löst är att om man har skrollat ner och ändrat höjden, sedan går till ipad vy så existerar den fortfarande samt ser konstig ut. Detta är något jag skall lösa med javascript.
 
 **Payment plan**
 ***
