@@ -123,9 +123,9 @@ text
 
 **De tre fördelarna med flera pixlar för ipad och desktop**
 ***
-Då skärmen blir anpassad för plattor så göms de gamla divsen vid namn "slide" och då visas...
-Då gömmer den den bit där texten stog och visar sedan istället en ny div inuti denna samma div som har all text i sig istället för att man skall trycka på dem eftersom det är en större skärm och det får plats allt
-Den innehåller en rubrik och en paragraph, och den diven som håller bilden och denna text ändrar det hållet den är positionerad med flexbox. Så den blir positionerad som en row
+* Då skärmen blir anpassad för plattor så göms de gamla divsen vid namn "slide" och då visas...
+* Då gömmer den den bit där texten stog och visar sedan istället en ny div inuti denna samma div som har all text i sig istället för att man skall trycka på dem eftersom det är en större skärm och det får plats allt
+* Den innehåller en rubrik och en paragraph, och den diven som håller bilden och denna text ändrar det hållet den är positionerad med flexbox. Så den blir positionerad som en row
 
 
 **Start skärmen**
