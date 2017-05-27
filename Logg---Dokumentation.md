@@ -130,4 +130,9 @@ text
 
 **Start skärmen**
 ***
-text
+* För desktop så göms parallax effekten och istället ändras text behållar (behållaren...) till höjden 100vh samt att den får en rosa bakgrund.
+* Text be behållaren får en bild bakgrund som jag planerar på att slumpa då man startar sidan.
+
+**Payment plan**
+***
+* Vid desktop vy så får den en rosa bakgrund samt en padding på toppen och en margin.
