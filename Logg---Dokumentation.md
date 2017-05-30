@@ -137,3 +137,15 @@ text
 **Payment plan**
 ***
 * Vid desktop vy så får den en rosa bakgrund samt en padding på toppen och en margin.
+
+## 2017-05-28
+### Förra lektionen gjorde jag:
+Start skärm animation, "bulletpoints"
+### Problemet blev:
+Headern hade en osynlig width på 100% som gjorde att man inte kunde trycka på skärmen.
+### Idag ska jag:
+Göra färdigt tabellen
+### Nästa lektion ska jag:
+textt
+
+text
