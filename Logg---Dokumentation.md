@@ -157,4 +157,4 @@ Glra download sidan bättre
 ### Nästa lektion ska jag:
 text
 
-text
+Efter testning på person märkte jag att jag behövde en pil som pekar ner så man vet att man skall skrolla ner,
