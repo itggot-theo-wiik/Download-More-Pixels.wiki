@@ -146,6 +146,6 @@ Headern hade en osynlig width på 100% som gjorde att man inte kunde trycka på 
 ### Idag ska jag:
 Göra färdigt tabellen
 ### Nästa lektion ska jag:
-textt
+Finslip + tabellen + download sidan
 
-text
+Denna lektion så gjorde jag början på den sida där man laddar ner pixlar, jag fortsätta med den virtuella mobilen och gav den mått osv. Jag gjorde så att toppen och botten av telefonen var 50px höga och gav dem olika färger för att dem skulle gå att separera då man kollade på dem
