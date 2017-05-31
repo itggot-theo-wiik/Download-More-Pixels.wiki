@@ -1,8 +1,5 @@
 # NewT
 
-### Färgtema
-[Färgtema](https://material.io/color/#!/?view.left=0&view.right=0&primary.color=1DE9B6&secondary.color=D81B60)
-
 ### Vad för sida?
 En sida där man kan "ladda ner mera pixlar", till och med 3D pixlar! Liknande Download more ram iden. Den ska ha en lång start sida som innehåller fördelarna med mera pixlar och de olika versionerna man kan ladda ner.
 
