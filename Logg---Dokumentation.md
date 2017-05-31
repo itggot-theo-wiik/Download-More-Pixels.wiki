@@ -146,3 +146,15 @@ Göra färdigt tabellen
 Finslip + tabellen + download sidan
 
 Denna lektion så gjorde jag början på den sida där man laddar ner pixlar, jag fortsätta med den virtuella mobilen och gav den mått osv. Jag gjorde så att toppen och botten av telefonen var 50px höga och gav dem olika färger för att dem skulle gå att separera då man kollade på dem
+
+## 2017-05-28
+### Förra lektionen gjorde jag:
+Fortsatte med "mobilen" där man laddar ner pixlar.
+### Problemet blev:
+En border stack ut där jag inte ville att den skulle vara
+### Idag ska jag:
+Glra download sidan bättre
+### Nästa lektion ska jag:
+text
+
+text
