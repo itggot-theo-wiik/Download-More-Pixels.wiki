@@ -7,6 +7,7 @@ En sida där man kan "ladda ner mera pixlar", till och med 3D pixlar! Liknande D
 Den ska vara anpassad till iPhone 4, iPad och för desktop.
 
 ### Skisser
+Skisser finns inuti Misc mappen
 
 ## 2017-04-18
 (Första lektionen så kan ej anteckna vad som gjordes förra lektionen)
