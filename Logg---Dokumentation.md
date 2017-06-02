@@ -5,7 +5,9 @@ En sida där man kan "ladda ner mera pixlar", till och med 3D pixlar! Liknande D
 
 ### Vilka enheter?
 Den ska vara anpassad till iPhone 4 - 320 x 480 (px)
+
 iPad - 768 x 1024 (px)
+
 Desktop - 1020< (px)
 
 ### Skisser
