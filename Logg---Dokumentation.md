@@ -4,7 +4,9 @@
 En sida där man kan "ladda ner mera pixlar", till och med 3D pixlar! Liknande Download more ram iden. Den ska ha en lång start sida som innehåller fördelarna med mera pixlar och de olika versionerna man kan ladda ner.
 
 ### Vilka enheter?
-Den ska vara anpassad till iPhone 4, iPad och för desktop.
+Den ska vara anpassad till iPhone 4 - 320 x 480 (px)
+iPad - 768 x 1024 (px)
+Desktop - 1020< (px)
 
 ### Skisser
 Skisser finns inuti Misc mappen
