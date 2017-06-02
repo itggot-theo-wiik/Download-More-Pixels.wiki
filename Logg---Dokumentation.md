@@ -172,3 +172,7 @@ Göra download sidan bättre finslipa
 **Markera färg på tabellen**
 ***
 * Denna del bygger nästan enbart på JS, så jag visar flödeschemat.
+
+**Download Sidan**
+***
+* Denna sida har en mobil telefon, som visar dem pixlar man laddar ner. Först är det en container som är 100vh i höjden och 100% bredd och denna har en bakgrundsfärg, denna inhåller 2 div's och är positionerade med flex, och hållet column.
