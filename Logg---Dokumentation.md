@@ -162,7 +162,7 @@ Göra download sidan bättre finslipa
 
 **Slumpad färg på start sidan**
 ***
-* blah bla
+* Efter sidan laddas så slumpas det ett tal mellan noll och 1, är talet högre än 0 men mindre än 0.33 så lägger den till en klass till hero_text_container som är en bakgrundsfärg, detta syns endast på desktop.
 
 **Pris räknare**
 ***
