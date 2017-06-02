@@ -1,4 +1,4 @@
-# NewT
+# Download More Pixels
 
 ### Vad för sida?
 En sida där man kan "ladda ner mera pixlar", till och med 3D pixlar! Liknande Download more ram iden. Den ska ha en lång start sida som innehåller fördelarna med mera pixlar och de olika versionerna man kan ladda ner.
