@@ -158,8 +158,17 @@ Fortsatte med "mobilen" där man laddar ner pixlar.
 ### Problemet blev:
 En border stack ut där jag inte ville att den skulle vara
 ### Idag ska jag:
-Glra download sidan bättre
+Göra download sidan bättre finslipa
 
-**titel**
+**Slumpad färg på start sidan**
 ***
 * blah bla
+
+**Pris räknare**
+***
+* Denna del bygger nästan enbart på JS, så jag visar flödeschemat.
+* FLÖDES SCHEMA
+
+**Markera färg på tabellen**
+***
+* Denna del bygger nästan enbart på JS, så jag visar flödeschemat.
