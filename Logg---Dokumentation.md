@@ -176,7 +176,7 @@ Göra download sidan bättre finslipa
 ***
 * Denna del bygger nästan enbart på JS, så jag visar flödeschemat.
 * Allt på en rad som är markerat blir av markerade och enbart den som trycktes senast kommer vara markerad
-* ![table_highlighter](https://drive.google.com/open?id=0B_eyHLTg4kUOTE1nWC1lZGFWZFk)
+* ![table highlighter](https://lh3.googleusercontent.com/NjTTPeytHhHgzENIa539QlROu2Y-ZUrvgXicNfwc3FLqzYBTUbR1d6LPvojiHNAFNQrmI70tS2uEWd0=w1920-h901-rw)
 
 **Download Sidan**
 ***
