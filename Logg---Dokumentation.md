@@ -167,7 +167,10 @@ Göra download sidan bättre finslipa
 **Pris räknare**
 ***
 * Denna del bygger nästan enbart på JS, så jag visar flödeschemat.
-* FLÖDES SCHEMA
+* Den bygger på flera delar, första delen ger variabler värdet 0.
+* ![On Start](https://lh4.googleusercontent.com/fX4CG7RTeoGmvajWs6pKghM2ww_YxlGwHXUEqzRPe3kQLMfZ_iCSbiefBr-LuMyrWwNA5o7OpzJQpxg=w1920-h901-rw)
+* Då man trycker på en knapp som skickar med dess id. T.ex _width_1, 1 här symboliserar ettan att det är den billigaste versionen och startar då prisräknar funktion som returnerar ett värde på width_price eftersom id't som skickades med hade width i namnet
+* ![Pris Räknare](https://lh6.googleusercontent.com/DsM2IooxD9WRcWb4WraDqreR0WXC0c5wqflZci2qQlprlunT47julJUXx0YRkhuboipHIkCeYD8Zk_s=w1920-h901-rw)
 
 **Markera färg på tabellen**
 ***
